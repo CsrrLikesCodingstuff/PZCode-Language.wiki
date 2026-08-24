@@ -1,27 +1,58 @@
-# PZcode
+# PZCode
 
-  PZcode is a small programming language and compiler project.
+  PZCode is a small, beginner-friendly programming language and interpreter written in Python.
 
-  The goal of PZcode is to provide a simple way to write code in `.pz` files and compile it into `.pzc` files.
+  PZCode uses `.pzc` files as its source files. The interpreter reads these files and executes the commands inside them.
+
+  ## Features
+
+  PZCode currently supports:
+
+  - Printing text and values
+  - Variables
+  - Basic mathematics
+  - User input
+  - Conditions
+  - `else` statements
+  - Counted loops
+  - `repeat while` loops
+  - Random numbers
+  - Text conversion
+  - Text length checking
+  - Waiting
+  - Clearing the screen
+  - Running `.pzc` files
+  - Interactive help commands
+
+  ## Example
+
+  ```pzc
+  store 10 in score
+  store score + 25 in final_score
+  say final_score
 
   ## Project Status
 
-  PZcode is currently under development.
+  PZCode is an open-source learning project and is still being developed.
 
-  The compiler is being built step by step, starting with:
+  The project is intended to help beginners understand:
 
-  - Reading PZcode source files
-  - Checking for syntax errors
-  - Compiling source code
-  - Saving `.pzc` files
+  - How interpreters work
+  - How programming languages process commands
+  - How variables and expressions are handled
+  - How source files can be executed
 
   ## Documentation
 
-  - [Getting Started](Getting-Started)
-  - [PZcode Language](PZcode-Language)
-  - [Compiler Usage](Compiler-Usage)
-  - [PZC File Format](PZC-File-Format)
-  - [Examples](Examples)
-  - [Troubleshooting](Troubleshooting)
-  - [Roadmap](Roadmap)
-  - [Contributing](Contributing)
+  - Getting Started (Getting-Started)
+  - Language Reference (Language-Reference)
+  - Commands (Commands)
+  - Examples (Examples)
+  - Interpreter (Interpreter)
+  - Building (Building)
+  - Troubleshooting (Troubleshooting)
+  - Roadmap (Roadmap)
+
+  ## License
+
+  PZCode is licensed under the MIT License.
